@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "rafiq",
+  "version": "${version}",
+  "name": "Rafiq - AI Companion",
+  "description": "A Saudi-dialect AI companion powered by Gemini Live. He hears you, talks with you, and sees your screen.",
+  "authors": ["the player"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.rafiq.RafiqClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
